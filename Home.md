@@ -5,5 +5,5 @@ Az Atari által készített már ikonikusnak számító Breakout arcade játék 
 [A projekt oldala.](https://ainozu.web.elte.hu)
 
 ## UML
-![](https://media.discordapp.net/attachments/846345825205485598/932673760736215061/unknown.png)
+![](https://cdn.discordapp.com/attachments/834922555499741264/932689331842326558/unknown.png)
 
